@@ -1,0 +1,1 @@
+var json_Balaidesa_48 = {"type":"FeatureCollection","name":"Balaidesa_48","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"Balaidesa","Alamat":"Karangsalam Kidul"},"geometry":{"type":"Point","coordinates":[109.212510403655358,-7.401756435341398]}}]}
